@@ -1,0 +1,8 @@
+{
+    "mdb.presetConnections": [
+        {
+            "name": "Preset Connection",
+            "connectionString": "mongodb://CodeStrike:CsBYNOuawCh0qUbg@ac-esfnt4x-shard-00-00.inwalem.mongodb.net:27017,ac-esfnt4x-shard-00-01.inwalem.mongodb.net:27017,ac-esfnt4x-shard-00-02.inwalem.mongodb.net:27017/?ssl=true&replicaSet=atlas-baqkxy-shard-0&authSource=admin&appName=Cluster0/interview-ai"
+        }
+    ]
+}
